@@ -1,0 +1,15 @@
+# Visual Studio ve Kullanıcıya Özel Ayarlar
+.vs/
+*.suo
+*.user
+
+# Derleme Çıktıları (En Önemlileri)
+[Bb]in/
+[Oo]bj/
+
+# NuGet Paketleri
+packages/
+
+# Geçici ve log dosyaları
+*.log
+*.DS_Store
